@@ -39,17 +39,20 @@
 |-------------|---------|
 | Python | 3.9+ |
 | Node.js | 18+ |
-| PostgreSQL | 16 (or Docker) |
+| PostgreSQL | 16+ (locally installed) |
 
 ### 1️⃣ Clone & Setup Database
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/typeflow.git
-cd typeflow
+git clone https://github.com/H-arshal/TypeFlow.git
+cd TypeFlow
+```
 
-# Start PostgreSQL with Docker
-docker-compose up -d
+**Database Setup (PostgreSQL):**
+```sql
+-- Connect to PostgreSQL and create the database
+CREATE DATABASE typing_db;
 ```
 
 ### 2️⃣ Backend Setup
